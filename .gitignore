@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 mlruns/
 mlartifacts/
+# Temporary Docker image archive
+mp297-api.tar
