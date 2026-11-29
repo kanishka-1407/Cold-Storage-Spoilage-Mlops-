@@ -46,18 +46,18 @@ tracking:
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
-    storage_days: null
-    temp_set_c: null
-    humidity_pct: null
-    power_cuts_hours: null
-    bag_weight_kg: null
-    door_openings_per_day: null
-  most_drifted_feature: null
+    storage_days: 0.0582
+    temp_set_c: 0.034
+    humidity_pct: 0.0396
+    power_cuts_hours: 0.0567
+    bag_weight_kg: 3.449
+    door_openings_per_day: 0.0392
+  most_drifted_feature: bag_weight_kg
   mae_by_group:            # v1 on later.csv, per value of chamber
-    'Chamber 1': null
-    'Chamber 2': null
-    'Chamber 3': null
-  worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+    'Chamber 1': 0.7102
+    'Chamber 2': 1.68
+    'Chamber 3': 0.6001
+  worst_served_group: 'Chamber 2'
+  mae_v1_on_check: 1.1527    # v1 on the last 30% of later.csv (by date)
+  mae_v2_on_check: 1.1527    # v2 on the same rows
+  decision: keep           # promote or keep
