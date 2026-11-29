@@ -51,10 +51,10 @@ class PredictRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     storage_days: float = Field(ge=0)
-    temp_set_c: float
+    temp_set_c: float = Field(ge=0)
     humidity_pct: float = Field(ge=0, le=100)
     power_cuts_hours: float = Field(ge=0)
-    bag_weight_kg: float = Field(gt=0)
+    bag_weight_kg: float = Field(gt=0, le=80)
     door_openings_per_day: float = Field(ge=0)
     crop: str = Field(min_length=1)
     chamber: str = Field(min_length=1)
